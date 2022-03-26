@@ -20,8 +20,18 @@ El comando TCP/IP utilizado fue el de IPCONFIG en cual me permite revisar las di
 
 ### PC 5 
 >La tarjeta NIC FastEthernet0 tomo correctamente la IP 10.3.15.24 para el PC 5
+
 ![image](https://user-images.githubusercontent.com/78450717/160224231-c12ea31a-32f0-4443-a123-98f6d8dec9f6.png)
 
 ### PC 6 
 >La tarjeta NIC FastEthernet0 tomo correctamente la IP 10.3.15.17 para el PC 6
+
 ![image](https://user-images.githubusercontent.com/78450717/160224238-93d7f4c4-e66d-4d8b-a33f-b7dfd3f09abd.png)
+
+
+## Verifique que se haya asignado correctamente las direcciones IP y que estén activas cada una de las interfaces del router R1. ¿Qué comando CISCO debe utilizar? Capture la verificación realizada y documente lo encontrado
+
+Para verificar las interfaces de FastEthernet0/1 y LoopBack0 que se configuraron en el router mediante el comando de cisco show IP inter br, nos muestra las interfaces activas y con la IP asignada correspondiente.
+
+![image](https://user-images.githubusercontent.com/78450717/160224395-38743602-74f8-4319-b6e9-13d5348743a5.png)
+ 
