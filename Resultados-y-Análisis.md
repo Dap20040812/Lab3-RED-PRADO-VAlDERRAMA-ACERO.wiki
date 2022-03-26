@@ -12,12 +12,16 @@ El comando TCP/IP utilizado fue el de IPCONFIG en cual me permite revisar las di
 
 ### PC 3 
 >La tarjeta NIC FastEthernet0 tomo correctamente la IP 10.3.15.16 para el PC 3
+![image](https://user-images.githubusercontent.com/78450717/160224226-c74460a2-0e99-4fae-9c09-3658db0674ed.png)
 
 ### PC 4 
 >La tarjeta NIC FastEthernet0 tomo correctamente la IP 10.3.15.12 para el PC 4
+![image](https://user-images.githubusercontent.com/78450717/160224213-fa88d827-4a1c-4da5-ba46-3a6e3c9322fe.png)
 
 ### PC 5 
 >La tarjeta NIC FastEthernet0 tomo correctamente la IP 10.3.15.24 para el PC 5
+![image](https://user-images.githubusercontent.com/78450717/160224231-c12ea31a-32f0-4443-a123-98f6d8dec9f6.png)
 
 ### PC 6 
 >La tarjeta NIC FastEthernet0 tomo correctamente la IP 10.3.15.17 para el PC 6
+![image](https://user-images.githubusercontent.com/78450717/160224238-93d7f4c4-e66d-4d8b-a33f-b7dfd3f09abd.png)
