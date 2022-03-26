@@ -34,4 +34,17 @@ El comando TCP/IP utilizado fue el de IPCONFIG en cual me permite revisar las di
 Para verificar las interfaces de FastEthernet0/1 y LoopBack0 que se configuraron en el router mediante el comando de cisco show IP inter br, nos muestra las interfaces activas y con la IP asignada correspondiente.
 
 ![image](https://user-images.githubusercontent.com/78450717/160224395-38743602-74f8-4319-b6e9-13d5348743a5.png)
+
+## Verifique que haya conectividad entre las PCs pertenecientes a la red LAN. ¿Qué comandos TCP/IP debe utilizar? ¿Los PCs tienen conectividad con su puerta de enlace? ¿Por qué? Capture la verificación realizada y documente lo encontrado. 
+
+![image](https://user-images.githubusercontent.com/78450717/160224482-00c0cb74-a573-4199-95b6-3e6c8c62491a.png)
+![image](https://user-images.githubusercontent.com/78450717/160224478-3b31a3a2-4ee2-4447-93a7-239c4ec006c7.png)
+![image](https://user-images.githubusercontent.com/78450717/160224487-420a11b2-c9b4-4472-b0b5-a744d8628ac3.png)
+
+
+
+## Analice el tráfico generado en la LAN al verificar la conectividad de un PC a otro y de un PC al gateway. Justifique su análisis utilizando capturas con el simulador de Cisco Packet Tracer.
+
+![image](https://user-images.githubusercontent.com/78450717/160224499-7c8f948a-e7f2-44f3-bd03-9d2f5332e051.png)
+
  
