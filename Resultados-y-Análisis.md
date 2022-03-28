@@ -32,9 +32,13 @@ Todos los pc cumplen con la IP asignada y cada uno de ellos también tienen corr
 
 ## Verifique que se haya asignado correctamente las direcciones IP y que estén activas cada una de las interfaces del router R1. ¿Qué comando CISCO debe utilizar? Capture la verificación realizada y documente lo encontrado
 
-Para verificar las interfaces de FastEthernet0/1 y LoopBack0 que se configuraron en el router mediante el comando de cisco show IP inter br, nos muestra las interfaces activas y con la IP asignada correspondiente.
+Para verificar las interfaces de FastEthernet0/1 y LoopBack0 que se configuraron en el router mediante el comando de cisco show IP inter br, nos muestra las interfaces activas y con la IP asignada correspondiente y que estén en funcionamiento mediante la información de la IP, el status actual y si el protocolo esta activo.
 
 ![image](https://user-images.githubusercontent.com/78450717/160224395-38743602-74f8-4319-b6e9-13d5348743a5.png)
+
+Como se observa todos los datos cumplen los requisitos de la tabla de datos de IP asignada.
+
+![image](https://user-images.githubusercontent.com/78450717/160326059-a75488f6-4256-4832-be5e-552c877e82ae.png)
 
 ## Verifique que haya conectividad entre las PCs pertenecientes a la red LAN. ¿Qué comandos TCP/IP debe utilizar? ¿Los PCs tienen conectividad con su puerta de enlace? ¿Por qué? Capture la verificación realizada y documente lo encontrado. 
 
