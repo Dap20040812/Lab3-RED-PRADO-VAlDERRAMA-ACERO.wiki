@@ -47,11 +47,13 @@ Como se observa todos los datos cumplen los requisitos de la tabla de datos de I
 > Caso 1: PC4 a PC1
 <br>
 
-![image](https://user-images.githubusercontent.com/78450717/160224482-00c0cb74-a573-4199-95b6-3e6c8c62491a.png)
+![image](https://user-images.githubusercontent.com/78450717/160224478-3b31a3a2-4ee2-4447-93a7-239c4ec006c7.png)
+
 > Caso 2: PC4 a PC PC 6
 <br>
 
-![image](https://user-images.githubusercontent.com/78450717/160224478-3b31a3a2-4ee2-4447-93a7-239c4ec006c7.png)
+![image](https://user-images.githubusercontent.com/78450717/160326704-593a793b-e614-4e36-95c0-b8b31ecfad93.png)
+
 > Caso 3: PC6 a PC5
 <br>
 
@@ -59,12 +61,15 @@ Como se observa todos los datos cumplen los requisitos de la tabla de datos de I
 
 > Caso 4: PC2 a puerta de enlace
 <br>
+
 ![image](https://user-images.githubusercontent.com/78450717/160326466-de962772-6be7-459c-9aad-ff613301dc48.png)
 
+Como se observa en la imagen los pc si tienen conexión a su puerta de enlace y esto es debido a que las puertas de enlace son las que se encarga de comunicar las redes traduciendo la direcciones IP por los tanto para que un pc pueda transmitir un paquete este debe pasar por la puerta de enlace, por lo tanto, todos los pc se les asigno su puerta de enlace lo que lleva a que estos estes conectados a esta. 
 
 
 
 ## Analice el tráfico generado en la LAN al verificar la conectividad de un PC a otro y de un PC al gateway. Justifique su análisis utilizando capturas con el simulador de Cisco Packet Tracer.
+
 
 ![image](https://user-images.githubusercontent.com/78450717/160224499-7c8f948a-e7f2-44f3-bd03-9d2f5332e051.png)
 
