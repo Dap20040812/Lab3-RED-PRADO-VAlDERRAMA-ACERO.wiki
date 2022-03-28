@@ -37,9 +37,15 @@ Para verificar las interfaces de FastEthernet0/1 y LoopBack0 que se configuraron
 
 ## Verifique que haya conectividad entre las PCs pertenecientes a la red LAN. ¿Qué comandos TCP/IP debe utilizar? ¿Los PCs tienen conectividad con su puerta de enlace? ¿Por qué? Capture la verificación realizada y documente lo encontrado. 
 
+### Se utilizo el comando PING para verificar la conexión entre los pc, y para probar todos los casos posibles se realizó un ping dentro de dos pc conectados por el mismo switch y otro conectado a un pc de diferentes switches.
+
+> Caso 1: PC4 a PC1
 ![image](https://user-images.githubusercontent.com/78450717/160224482-00c0cb74-a573-4199-95b6-3e6c8c62491a.png)
+> Caso 2: PC4 a PC PC 6
 ![image](https://user-images.githubusercontent.com/78450717/160224478-3b31a3a2-4ee2-4447-93a7-239c4ec006c7.png)
+> Caso 3: PC6 a PC5
 ![image](https://user-images.githubusercontent.com/78450717/160224487-420a11b2-c9b4-4472-b0b5-a744d8628ac3.png)
+
 
 
 
