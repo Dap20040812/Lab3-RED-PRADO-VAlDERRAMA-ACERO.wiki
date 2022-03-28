@@ -64,7 +64,7 @@ Como se observa todos los datos cumplen los requisitos de la tabla de datos de I
 
 ![image](https://user-images.githubusercontent.com/78450717/160326466-de962772-6be7-459c-9aad-ff613301dc48.png)
 
-Como se observa en la imagen los pc si tienen conexión a su puerta de enlace y esto es debido a que las puertas de enlace son las que se encarga de comunicar las redes traduciendo la direcciones IP por los tanto para que un pc pueda transmitir un paquete este debe pasar por la puerta de enlace, por lo tanto, todos los pc se les asigno su puerta de enlace lo que lleva a que estos estes conectados a esta. 
+Como se observa en la imagen los pc si tienen conexión a su puerta de enlace y esto es debido a que las puertas de enlace son las que se encarga de comunicar las redes traduciendo la direcciones IP por los tanto para que un pc pueda transmitir un paquete este debe pasar por la puerta de enlace, por lo tanto, todos los pc se les asigno su puerta de enlace lo que lleva a que estos estes conectados a esta.[1]
 
 
 
