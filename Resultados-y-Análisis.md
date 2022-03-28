@@ -57,6 +57,10 @@ Como se observa todos los datos cumplen los requisitos de la tabla de datos de I
 
 ![image](https://user-images.githubusercontent.com/78450717/160224487-420a11b2-c9b4-4472-b0b5-a744d8628ac3.png)
 
+> Caso 4: PC2 a puerta de enlace
+<br>
+![image](https://user-images.githubusercontent.com/78450717/160326466-de962772-6be7-459c-9aad-ff613301dc48.png)
+
 
 
 
