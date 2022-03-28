@@ -13,10 +13,6 @@ El comando TCP/IP utilizado fue el de IPCONFIG en cual me permite revisar las di
 ### PC 3 
 >La tarjeta NIC FastEthernet0 tomo correctamente la IP 10.3.15.16 para el PC 3
 
-La simulación en Cisco Packet Tracer se realizo utilizando los pc 5 al pc 6.
-
-![image](https://user-images.githubusercontent.com/78450717/160438387-6838ffcf-38be-48fb-8e5d-6451c675c408.png)
-
 ![image](https://user-images.githubusercontent.com/78450717/160224226-c74460a2-0e99-4fae-9c09-3658db0674ed.png)
 
 ### PC 4 
@@ -69,12 +65,18 @@ Como se observa todos los datos cumplen los requisitos de la tabla de datos de I
 
 ![image](https://user-images.githubusercontent.com/78450717/160326466-de962772-6be7-459c-9aad-ff613301dc48.png)
 
-Como se observa en la imagen los pc si tienen conexión a su puerta de enlace y esto es debido a que las puertas de enlace son las que se encarga de comunicar las redes traduciendo la direcciones IP por los tanto para que un pc pueda transmitir un paquete este debe pasar por la puerta de enlace, por lo tanto, todos los pc se les asigno su puerta de enlace lo que lleva a que estos estes conectados a esta.[1]
+Como se observa en la imagen los pc si tienen conexión a su puerta de enlace y esto es debido a que las puertas de enlace son las que se encarga de comunicar las redes traduciendo la direcciones IP por los tanto para que un pc pueda transmitir un paquete este debe pasar por la puerta de enlace, por lo tanto, todos los pc se les asigno su puerta de enlace mientras que tengan el mismo identifacor de red estaran conectados es esta.[1]
 
 
 
 ## Analice el tráfico generado en la LAN al verificar la conectividad de un PC a otro y de un PC al gateway. Justifique su análisis utilizando capturas con el simulador de Cisco Packet Tracer.
 
+La simulación en Cisco Packet Tracer se realizo utilizando los pc 5 al pc 6.
+
+![image](https://user-images.githubusercontent.com/78450717/160438387-6838ffcf-38be-48fb-8e5d-6451c675c408.png)
+
+![image](https://user-images.githubusercontent.com/78450717/160448547-4e99233b-6252-4a34-ac5d-6e9bda2d1040.png)
+![image](https://user-images.githubusercontent.com/78450717/160448810-85ae23a1-ada7-4475-af1f-85bc2b595436.png)
 
 ![image](https://user-images.githubusercontent.com/78450717/160224499-7c8f948a-e7f2-44f3-bd03-9d2f5332e051.png)
 
