@@ -77,7 +77,8 @@ La simulación en Cisco Packet Tracer se realizo utilizando los pc 5 al pc 6.
 
 ![image](https://user-images.githubusercontent.com/78450717/160448547-4e99233b-6252-4a34-ac5d-6e9bda2d1040.png)
 ![image](https://user-images.githubusercontent.com/78450717/160448810-85ae23a1-ada7-4475-af1f-85bc2b595436.png)
+![image](https://user-images.githubusercontent.com/78450717/160453705-33cde4ef-22cd-49dd-b415-0ffdca460321.png)
 
-![image](https://user-images.githubusercontent.com/78450717/160224499-7c8f948a-e7f2-44f3-bd03-9d2f5332e051.png)
 
+![image](https://user-images.githubusercontent.com/78450717/160452550-815b1417-ddcf-44a5-8a0a-395ac000e606.png)
  
