@@ -1,0 +1,1 @@
+Con el fin de realizar la topología lógica pedida en la guía a través de la topología física, es necesario identificar los equipos necesarios los cuales con los PCs 1,2,3,4,5,6 ,los switch 1,2 y el router 1, además en necesario agregar  
