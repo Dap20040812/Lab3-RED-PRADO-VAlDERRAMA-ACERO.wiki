@@ -12,6 +12,11 @@ El comando TCP/IP utilizado fue el de IPCONFIG en cual me permite revisar las di
 
 ### PC 3 
 >La tarjeta NIC FastEthernet0 tomo correctamente la IP 10.3.15.16 para el PC 3
+
+La simulación en Cisco Packet Tracer se realizo utilizando los pc 5 al pc 6.
+
+![image](https://user-images.githubusercontent.com/78450717/160438387-6838ffcf-38be-48fb-8e5d-6451c675c408.png)
+
 ![image](https://user-images.githubusercontent.com/78450717/160224226-c74460a2-0e99-4fae-9c09-3658db0674ed.png)
 
 ### PC 4 
