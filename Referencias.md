@@ -1,0 +1,1 @@
+[1] “Gateway,” Infotecs. [Online]. Available: https://infotecs.mx/blog/gateway.html#:~:text=La%20principal%20funci%C3%B3n%20de%20una,de%20una%20red%20a%20otra.(Accessed: 27-Mar-2022). 
