@@ -28,8 +28,7 @@ El comando TCP/IP utilizado fue el de IPCONFIG en cual me permite revisar las di
 
 ![image](https://user-images.githubusercontent.com/78450717/160224238-93d7f4c4-e66d-4d8b-a33f-b7dfd3f09abd.png)
 
-
-
+Todos los pc cumplen con la IP asignada y cada uno de ellos también tienen correctamente asignada la mascara de subred 255.255.255.0 y el default Gateway 10.3.15.1
 
 ## Verifique que se haya asignado correctamente las direcciones IP y que estén activas cada una de las interfaces del router R1. ¿Qué comando CISCO debe utilizar? Capture la verificación realizada y documente lo encontrado
 
