@@ -1,6 +1,6 @@
 ## Verifique que se haya asignado correctamente las direcciones IP a cada una de las interfaces NIC de los PCs. ¿Qué comando TCP/IP debe utilizar? Capture la verificación realizada y documente lo encontrado. 
 
-El comando TCP/IP utilizado fue el de IPCONFIG en cual me permite revisar las direcciones IP y también el resto de los datos registrados.
+El comando TCP/IP utilizado fue el de IPCONFIG en cual me permite revisar las direcciones IP y también el resto de los datos registrados. Por lo tanto, se aplicó este comando en la command prompt de cada pc para verificar esta información como se observa en las siguientes imágenes: 
 
 ### PC 1 
 >La tarjeta NIC FastEthernet0 tomo correctamente la IP 10.3.15.7 para el PC 1
@@ -29,6 +29,8 @@ El comando TCP/IP utilizado fue el de IPCONFIG en cual me permite revisar las di
 ![image](https://user-images.githubusercontent.com/78450717/160224238-93d7f4c4-e66d-4d8b-a33f-b7dfd3f09abd.png)
 
 
+
+
 ## Verifique que se haya asignado correctamente las direcciones IP y que estén activas cada una de las interfaces del router R1. ¿Qué comando CISCO debe utilizar? Capture la verificación realizada y documente lo encontrado
 
 Para verificar las interfaces de FastEthernet0/1 y LoopBack0 que se configuraron en el router mediante el comando de cisco show IP inter br, nos muestra las interfaces activas y con la IP asignada correspondiente.
@@ -40,10 +42,16 @@ Para verificar las interfaces de FastEthernet0/1 y LoopBack0 que se configuraron
 ### Se utilizo el comando PING para verificar la conexión entre los pc, y para probar todos los casos posibles se realizó un ping dentro de dos pc conectados por el mismo switch y otro conectado a un pc de diferentes switches.
 
 > Caso 1: PC4 a PC1
+<br>
+
 ![image](https://user-images.githubusercontent.com/78450717/160224482-00c0cb74-a573-4199-95b6-3e6c8c62491a.png)
 > Caso 2: PC4 a PC PC 6
+<br>
+
 ![image](https://user-images.githubusercontent.com/78450717/160224478-3b31a3a2-4ee2-4447-93a7-239c4ec006c7.png)
 > Caso 3: PC6 a PC5
+<br>
+
 ![image](https://user-images.githubusercontent.com/78450717/160224487-420a11b2-c9b4-4472-b0b5-a744d8628ac3.png)
 
 
