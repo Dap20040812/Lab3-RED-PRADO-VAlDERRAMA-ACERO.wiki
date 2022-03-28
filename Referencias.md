@@ -1,1 +1,3 @@
 [1] “Gateway,” Infotecs. [Online]. Available: https://infotecs.mx/blog/gateway.html#:~:text=La%20principal%20funci%C3%B3n%20de%20una,de%20una%20red%20a%20otra.(Accessed: 27-Mar-2022). 
+
+[2] O. Espinosa, “En qué consiste el comando tracert o traceroute,” RedesZone, 21-Oct-2021. [Online]. Available: https://www.redeszone.net/tutoriales/internet/que-es-comando-tracert-traceroute/ (Accessed: 27-Mar-2022). 
